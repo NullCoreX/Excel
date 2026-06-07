@@ -24,7 +24,6 @@
 - [🐛 Troubleshooting](#-troubleshooting)
 - [🔧 Development](#-development)
 - [🤝 Contributing](#-contributing)
-- [📄 License](#-license)
 
 ---
 
