@@ -19,7 +19,6 @@
 - [🚀 Getting Started](#-getting-started)
 - [🧩 How It Works](#-how-it-works)
 - [📁 Output Structure](#-output-structure)
-- [🎨 Table Border Characters](#-table-border-characters)
 - [⚙️ Customization](#️-customization)
 - [🐛 Troubleshooting](#-troubleshooting)
 - [🔧 Development](#-development)
